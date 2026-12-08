@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Ali Usman | Full Stack Engineer</title>
+  <meta name="description" content="Portfolio of Muhammad Ali Usman, Full Stack Engineer building backend systems, AI/LLM products and cloud platforms. FastAPI, NestJS, RAG, Kubernetes, Azure, AWS." />
+  <meta property="og:title" content="Muhammad Ali Usman | Full Stack Engineer" />
+  <meta property="og:description" content="Backend, AI/LLM systems and cloud. 8+ years shipping software for teams in Singapore, Australia and the US." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0e1a" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="crt" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#start" class="logo">ALI<span>.EXE</span></a>
+    <nav>
+      <a href="#stats">Stats</a>
+      <a href="#levels">Levels</a>
+      <a href="#quests">Quests</a>
+      <a href="#achievements">Trophies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="sound" class="sound" aria-pressed="false" title="Toggle 8-bit sound">SFX: OFF</button>
+  </header>
+
+  <!-- TITLE SCREEN -->
+  <section id="start" class="title-screen">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="hud">
+      <span>1UP <b class="blink-slow">00</b></span>
+      <span>HI-SCORE <b>60%&gt;97%</b></span>
+      <span>LV <b>8+ YRS</b></span>
+    </div>
+    <div class="title-inner">
+      <div id="avatar" class="avatar" role="img" aria-label="Pixel art portrait of Ali"></div>
+      <h1 class="title">
+        <span class="t1">MUHAMMAD</span>
+        <span class="t2">ALI USMAN</span>
+      </h1>
+      <p class="subtitle">FULL STACK ENGINEER &middot; AI / LLM &middot; CLOUD</p>
+      <p class="tagline">I build backends, AI agents and the platforms they run on.<br>From product idea to production, for teams in Singapore, Australia and the US.</p>
+      <a href="#stats" class="press-start">&#9654; PRESS START</a>
+      <p class="coins">&copy; 2018-2026 &nbsp; CREDITS 01</p>
+    </div>
+  </section>
+
+  <!-- PLAYER STATS -->
+  <section id="stats" class="section">
+    <h2 class="section-title"><span>01</span> PLAYER SELECT</h2>
+    <div class="player">
+      <div class="card pixel-box">
+        <div class="card-head">PLAYER 1</div>
+        <dl class="sheet">
+          <dt>NAME</dt><dd>Muhammad Ali Usman</dd>
+          <dt>CLASS</dt><dd>Full Stack Engineer</dd>
+          <dt>LEVEL</dt><dd>8+ years in production</dd>
+          <dt>GUILD</dt><dd>360F (Singapore, remote)</dd>
+          <dt>BASE</dt><dd>Central Java, Indonesia</dd>
+          <dt>MODE</dt><dd class="green">Open to remote &#9679;</dd>
+        </dl>
+        <p class="bio">Started in PHP shops in Yogyakarta, led an internal IS team at an automotive plant, raised delivery-estimate accuracy at an Australian e-commerce company, and now builds AI agent platforms for insurers. I like clean domain boundaries, boring deploys and AI that is measured, traced and actually useful.</p>
+      </div>
+
+      <div class="card pixel-box">
+        <div class="card-head">STATS</div>
+        <ul class="bars">
+          <li><span>BACKEND / APIs</span><i style="--v:95%"></i></li>
+          <li><span>AI AGENTS &amp; RAG</span><i style="--v:88%"></i></li>
+          <li><span>AUTH &amp; SECURITY</span><i style="--v:85%"></i></li>
+          <li><span>CLOUD / DEVOPS</span><i style="--v:80%"></i></li>
+          <li><span>FRONTEND</span><i style="--v:72%"></i></li>
+        </ul>
+        <div class="card-head small">INVENTORY</div>
+        <ul class="inventory">
+          <li>Python</li><li>TypeScript</li><li>PHP</li><li>Ruby</li>
+          <li>FastAPI</li><li>NestJS</li><li>Hono</li><li>Fastify</li><li>Rails</li><li>Symfony</li><li>Laravel</li>
+          <li>Next.js</li><li>React</li>
+          <li>Google ADK</li><li>RAG</li><li>LangWatch</li><li>Claude / OpenAI</li>
+          <li>Kafka</li><li>BullMQ</li><li>Postgres</li><li>pgvector</li><li>Redis</li>
+          <li>Kubernetes</li><li>Azure AKS</li><li>AWS KMS</li><li>Docker</li><li>GitOps</li><li>Grafana</li>
+          <li>Auth0</li><li>Ory</li><li>OAuth / SSO</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEVEL SELECT / PROJECTS -->
+  <section id="levels" class="section">
+    <h2 class="section-title"><span>02</span> LEVEL SELECT</h2>
+    <p class="section-sub">Pick a cartridge. Click <b>&#9654; PLAY</b> to see the screens.</p>
+
+    <div class="levels">
+      <article class="cart" data-gallery="product-factory">
+        <div class="cart-label">WORLD 1-1 &middot; <em>MAIN QUEST @ 360F</em></div>
+        <div class="cart-screen"><img src="assets/img/product-factory/04-stage1-strategist-chat.webp" alt="Product Factory strategist agent chat" loading="lazy"></div>
+        <h3>Product Factory</h3>
+        <p>AI product-design platform for insurers. A team of agents (strategist, benefit architect, actuarial pricing, configurator) takes a product idea to a concept note, product spec, pricing workbook and configuration file.</p>
+        <ul class="chips"><li>FastAPI</li><li>Google ADK</li><li>RAG</li><li>Kafka</li><li>LangWatch</li><li>AKS</li></ul>
+        <button class="play" type="button">&#9654; PLAY</button>
+      </article>
+
+      <article class="cart" data-gallery="klipin">
+        <div class="cart-label">WORLD 1-2 &middot; <em>SIDE QUEST</em></div>
+        <div class="cart-screen"><img src="assets/img/klipin/07-editor-clip.webp" alt="Klipin clip editor" loading="lazy"></div>
+        <h3>Klipin Studio</h3>
+        <p>Turns long videos into Shorts, TikTok and Reels. Offline transcripts (whisper.cpp), AI clip suggestions, speaker-following 9:16 auto-reframe (OpenCV), silence and filler-word trimming, captions, TTS hooks and auto-publishing to 4 platforms.</p>
+        <ul class="chips"><li>Next.js</li><li>Fastify</li><li>BullMQ</li><li>Drizzle</li><li>ffmpeg</li><li>whisper.cpp</li><li>OpenCV</li></ul>
+        <button class="play" type="button">&#9654; PLAY</button>
+      </article>
+
+      <article class="cart" data-gallery="cocokan">
+        <div class="cart-label">WORLD 1-3 &middot; <em>SIDE QUEST</em></div>
+        <div class="cart-screen"><img src="assets/img/cocokan/desktop-01-landing-id.webp" alt="Cocokan landing page" loading="lazy"></div>
+        <h3>Cocokan</h3>
+        <p>Dating app with safety built in: free intro chats, contacts hidden until a chat is upgraded, conversation slots for women, safety screening, live events, realtime WebSocket chat, Midtrans payments, bilingual UI and a full admin panel.</p>
+        <ul class="chips"><li>Next.js 15</li><li>Hono</li><li>WebSocket</li><li>Drizzle</li><li>Postgres</li><li>Midtrans</li></ul>
+        <button class="play" type="button">&#9654; PLAY</button>
+      </article>
+
+      <article class="cart" data-gallery="epos">
+        <div class="cart-label">WORLD 2-1 &middot; <em>MAIN QUEST @ 360F</em></div>
+        <div class="cart-screen"><img src="assets/img/epos/06-ops-sales-dashboard.webp" alt="EPOS sales dashboard" loading="lazy"></div>
+        <h3>EPOS</h3>
+        <p>Insurance advisor sales platform on NestJS microservices: user hierarchy, groups and tags, role-based access, automatic lead assignment, bulk user and lead import, and financial needs analysis reports.</p>
+        <ul class="chips"><li>NestJS</li><li>Microservices</li><li>RBAC</li><li>Auth0</li></ul>
+        <button class="play" type="button">&#9654; PLAY</button>
+      </article>
+
+      <article class="cart" data-gallery="trevis">
+        <div class="cart-label">WORLD 2-2 &middot; <em>SIDE QUEST</em></div>
+        <div class="cart-screen"><img src="assets/img/trevis/og.webp" alt="Trevis: your company's knowledge, one message away" loading="lazy"></div>
+        <h3>Trevis</h3>
+        <p>On-premise AI operations layer. Staff ask questions on WhatsApp; the agent picks the right integration (filtered by the asker's permissions), answers with a citation from the source of record, and logs everything.</p>
+        <ul class="chips"><li>NestJS</li><li>React + Vite</li><li>Prisma</li><li>pgvector</li><li>OpenBao</li><li>WhatsApp</li></ul>
+        <button class="play" type="button">&#9654; PLAY</button>
+      </article>
+
+      <article class="cart locked">
+        <div class="cart-label">WORLD 2-3 &middot; <em>IN DEVELOPMENT</em></div>
+        <div class="cart-screen lock-screen"><span>&#128274;</span><b>LOADING...</b></div>
+        <h3>Karira</h3>
+        <p>Job platform for Indonesian job seekers: aggregated listings, AI CV builder, ATS CV optimizer, profile-to-job match scores, and a token-metered Pro tier with provider-agnostic AI.</p>
+        <ul class="chips"><li>Next.js 16</li><li>Hono</li><li>Turborepo</li><li>AI matching</li></ul>
+        <button class="play" type="button" disabled>COMING SOON</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- QUEST LOG / EXPERIENCE -->
+  <section id="quests" class="section">
+    <h2 class="section-title"><span>03</span> QUEST LOG</h2>
+    <ol class="quests">
+      <li class="active">
+        <div class="q-lv">LV 7</div>
+        <div class="q-body">
+          <h3>Full Stack Engineer <em>@ 360F</em></h3>
+          <p class="q-meta">Feb 2026 - Present &middot; Singapore (Remote)</p>
+          <p>Built Product Factory's backend from scratch, multi-tenant auth used by several insurers (Ory + Auth0), EPOS features, AWS KMS signing for a bank portal, and owned AKS deployments from dev to prod.</p>
+        </div>
+      </li>
+      <li>
+        <div class="q-lv">LV 6</div>
+        <div class="q-body">
+          <h3>Backend Engineer <em>@ Boon</em></h3>
+          <p class="q-meta">Feb 2025 - Dec 2025 &middot; San Mateo, US (Remote)</p>
+          <p>Rails app automating trucking ops, an LLM + RAG order-extraction pipeline, and a 3D visualization platform for AI-assisted MEP building design.</p>
+        </div>
+      </li>
+      <li>
+        <div class="q-lv">LV 5</div>
+        <div class="q-body">
+          <h3>Backend Developer <em>@ Catch</em></h3>
+          <p class="q-meta">Dec 2021 - Feb 2025 &middot; Sydney, AU (Remote)</p>
+          <p>Raised delivery-estimate accuracy from 60% to 97%, built a third-party receipts service, helped migrate ClubCatch members to OnePass, added contract tests.</p>
+        </div>
+      </li>
+      <li>
+        <div class="q-lv">LV 4</div>
+        <div class="q-body">
+          <h3>Full Stack Developer <em>@ LOGIQUE</em></h3>
+          <p class="q-meta">Mar 2021 - Dec 2021 &middot; Jakarta (Remote)</p>
+          <p>APIs and server-side apps for client projects, API contracts with frontend, schema design and query tuning.</p>
+        </div>
+      </li>
+      <li>
+        <div class="q-lv">LV 3</div>
+        <div class="q-body">
+          <h3>Information System Lead <em>@ PT Aisin Indonesia Automotive</em></h3>
+          <p class="q-meta">Apr 2019 - Mar 2021 &middot; Karawang</p>
+          <p>Led in-house business applications and cross-company system integrations.</p>
+        </div>
+      </li>
+      <li>
+        <div class="q-lv">LV 2</div>
+        <div class="q-body">
+          <h3>Full Stack Laravel Engineer <em>@ Cerberus Works</em></h3>
+          <p class="q-meta">Sep 2018 - Apr 2019 &middot; Jakarta (Remote)</p>
+          <p>Client web applications on Laravel, from scoping to delivery.</p>
+        </div>
+      </li>
+      <li>
+        <div class="q-lv">LV 1</div>
+        <div class="q-body">
+          <h3>Back End Developer <em>@ Mindo Small Business Solutions</em></h3>
+          <p class="q-meta">Jan 2018 - Sep 2018 &middot; Yogyakarta</p>
+          <p>Symfony APIs for a social network, a cemetery mapping app, a hunting app and a crypto asset tracker. Game start.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="edu">&#127891; BONUS STAGE: B.Sc. Information Technology, BINUS University (2020-2022)</p>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section">
+    <h2 class="section-title"><span>04</span> ACHIEVEMENTS UNLOCKED</h2>
+    <div class="trophies">
+      <div class="trophy"><b>60%&gt;97%</b><span>Delivery estimate accuracy at Catch</span></div>
+      <div class="trophy"><b>12 / 0</b><span>Domains / circular deps after restructuring, enforced by import-linter</span></div>
+      <div class="trophy"><b>4 AGENTS</b><span>Idea &rarr; concept &rarr; spec &rarr; pricing &rarr; config, in one platform</span></div>
+      <div class="trophy"><b>MULTI-TENANT</b><span>Multi-tenant SSO, per-tenant IdPs, M2M tokens and passwordless OTP</span></div>
+      <div class="trophy"><b>4 PLATFORMS</b><span>Klipin auto-publishes to YouTube, TikTok, Instagram and Facebook</span></div>
+      <div class="trophy"><b>8+ YRS</b><span>Shipping for teams in Indonesia, Singapore, Australia and the US</span></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section continue">
+    <h2 class="continue-title">CONTINUE?</h2>
+    <p class="countdown" id="countdown" aria-hidden="true">9</p>
+    <p class="section-sub">Got a quest? I'm open to remote roles and freelance projects.</p>
+    <div class="actions">
+      <a class="btn yellow" href="mailto:aliusmanwork07@gmail.com">&#9993; EMAIL</a>
+      <a class="btn blue" href="https://www.linkedin.com/in/muhammad-ali-usman-326194387" target="_blank" rel="noopener">in LINKEDIN</a>
+      <a class="btn pink" href="https://github.com/aliusmn" target="_blank" rel="noopener">&lt;/&gt; GITHUB</a>
+      <a class="btn green" href="assets/CV_Muhammad_Ali_Usman.pdf" download>&#11015; CV.PDF</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 MUHAMMAD ALI USMAN &middot; INSERT COIN TO CONTINUE</p>
+    <p class="hint">psst: &uarr; &uarr; &darr; &darr; &larr; &rarr; &larr; &rarr; B A</p>
+  </footer>
+
+  <!-- GALLERY MODAL -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box pixel-box">
+      <div class="modal-head">
+        <h3 id="modal-title">SCREENS</h3>
+        <button class="close" type="button" aria-label="Close">&times;</button>
+      </div>
+      <figure>
+        <img id="modal-img" alt="">
+        <figcaption id="modal-cap"></figcaption>
+      </figure>
+      <div class="modal-nav">
+        <button type="button" class="prev" aria-label="Previous screen">&#9664; PREV</button>
+        <span id="modal-count">1/1</span>
+        <button type="button" class="next" aria-label="Next screen">NEXT &#9654;</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden>+30 LIVES! CHEAT CODE ACCEPTED</div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
