@@ -140,6 +140,15 @@
       ["09-mobile", "Mobile layout"],
     ]},
     "trevis": { title: "TREVIS", shots: [
+      ["03-try-agent", "Agent simulator: role → skill → permission check → source → audit log, traced live"],
+      ["02-overview", "Overview: questions answered with a source, recent activity, integration health"],
+      ["08-skills", "Skills: draft → pending review → active, each with its own use:<skill> permission"],
+      ["09-skill-history", "Audit history for every skill: who created, submitted and approved it"],
+      ["06-channel-roles", "WhatsApp roles: a column per approved skill, granted per role"],
+      ["05-access", "Allowlisted WhatsApp users with role, scope and direct skill grants"],
+      ["07-integrations", "Integrations: folders, APIs, login-only web apps and GitHub, with a playbook each"],
+      ["11-runtime", "Runtime: OpenClaw gateway health, model and skill workspace reload"],
+      ["13-roles-permissions", "Console roles: a separate permission matrix for admins"],
       ["og", "Trevis: on-prem AI for WhatsApp and Slack, permission-aware, cited, audited"],
     ]},
   };
