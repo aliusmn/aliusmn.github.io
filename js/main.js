@@ -128,6 +128,17 @@
       ["02-leads-list", "Leads list with automatic assignment and bulk import"],
       ["07-settings-users-management", "User hierarchy and role management"],
     ]},
+    "fresh-basket": { title: "FRESH BASKET", shots: [
+      ["01-home-hero", "Homepage on the Glozin 'Fresh Basket' layout, localized to Indonesian"],
+      ["02-home-categories-bestsellers", "Category carousel and best-seller tabs wired to WooCommerce categories"],
+      ["03-home-daily-deals", "Daily deals: sale products with countdown"],
+      ["04-shop-catalog", "Shop catalog with category, stock and price filters"],
+      ["05-product-variable", "Variable product: weight options with their own prices and stock"],
+      ["06-cart", "Cart with sale savings and shipping options"],
+      ["07-checkout", "Checkout: bank transfer or cash on delivery, IDR pricing"],
+      ["08-order-email", "Order confirmation email, captured in Mailpit"],
+      ["09-mobile", "Mobile layout"],
+    ]},
     "trevis": { title: "TREVIS", shots: [
       ["og", "Trevis: on-prem AI for WhatsApp and Slack, permission-aware, cited, audited"],
     ]},
